@@ -1,3 +1,45 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$classgEventDispatcher.html" title=" " alt="" coords="5,5,143,31"/>
+<area shape="rect" id="Node000000" href="$classgEvent.html" title=" " alt="" coords="5,437,72,465"/>
+<area shape="rect" id="Node000001" href="$classgAppPauseEvent.html" title=" " alt="" coords="160,5,290,33"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="39,422,46,335,61,223,84,115,99,73,118,44,137,30,162,22,158,26,139,34,122,48,104,75,89,117,66,224,52,336,44,422"/>
+<area shape="rect" id="Node000002" href="$classgAppResumeEvent.html" title=" " alt="" coords="153,57,297,85"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="40,421,49,345,64,248,87,157,101,121,118,96,133,84,154,76,150,81,136,89,122,100,106,123,92,158,70,249,54,346,45,422"/>
+<area shape="rect" id="Node000003" href="$classgCharTypedEvent.html" title=" " alt="" coords="158,109,292,137"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="41,422,52,355,68,273,90,197,103,167,118,147,136,134,159,126,155,130,138,138,122,150,108,170,95,199,73,275,57,356,46,422"/>
+<area shape="rect" id="Node000004" href="$classgDeviceOrientationChangedEvent.html" title=" " alt="" coords="123,161,327,206"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="39,421,45,377,59,322,82,265,98,239,118,216,136,204,134,208,122,220,102,242,87,268,64,323,51,378,44,422"/>
+<area shape="rect" id="Node000005" href="$classgJoystickConnectEvent.html" title=" " alt="" coords="140,229,310,257"/>
+<area shape="poly" id="edge5_Node000000_Node000005" title=" " alt="" coords="42,422,50,386,65,345,87,303,118,268,141,255,138,260,121,272,92,306,70,347,56,388,47,423"/>
+<area shape="rect" id="Node000006" href="$classgJoystickDisconnectEvent.html" title=" " alt="" coords="130,281,320,309"/>
+<area shape="poly" id="edge6_Node000000_Node000006" title=" " alt="" coords="47,422,74,369,94,342,118,320,143,307,140,312,121,324,98,346,79,372,52,424"/>
+<area shape="rect" id="Node000007" href="$classgKeyEvent.html" title=" " alt="" coords="180,333,270,361"/>
+<area shape="poly" id="edge7_Node000000_Node000007" title=" " alt="" coords="58,424,85,396,118,372,148,359,181,351,177,355,150,364,121,376,88,400,62,427"/>
+<area shape="rect" id="Node000010" href="$classgMouseButtonEvent.html" title=" " alt="" coords="149,385,301,413"/>
+<area shape="poly" id="edge10_Node000000_Node000010" title=" " alt="" coords="84,434,119,423,167,412,163,416,120,428,88,438"/>
+<area shape="rect" id="Node000013" href="$classgMouseMovedEvent.html" title=" " alt="" coords="148,437,302,465"/>
+<area shape="poly" id="edge13_Node000000_Node000013" title=" " alt="" coords="86,449,149,449,146,453,89,453"/>
+<area shape="rect" id="Node000014" href="$classgMouseScrolledEvent.html" title=" " alt="" coords="144,489,306,517"/>
+<area shape="poly" id="edge14_Node000000_Node000014" title=" " alt="" coords="85,464,120,474,167,487,163,490,119,479,87,469"/>
+<area shape="rect" id="Node000015" href="$classgTouchEvent.html" title=" " alt="" coords="173,541,276,569"/>
+<area shape="poly" id="edge15_Node000000_Node000015" title=" " alt="" coords="60,474,88,502,121,526,147,537,175,546,171,549,145,542,118,531,85,506,61,479"/>
+<area shape="rect" id="Node000016" href="$classgWindowFocusEvent.html" title=" " alt="" coords="147,593,302,621"/>
+<area shape="poly" id="edge16_Node000000_Node000016" title=" " alt="" coords="50,477,79,530,98,556,121,578,149,594,144,596,118,583,94,560,74,533,50,482"/>
+<area shape="rect" id="Node000017" href="$classgWindowLoseFocusEvent.html" title=" " alt="" coords="132,645,318,673"/>
+<area shape="poly" id="edge17_Node000000_Node000017" title=" " alt="" coords="44,477,56,515,70,555,92,596,121,630,142,644,137,646,118,635,87,599,65,558,50,516,45,483"/>
+<area shape="rect" id="Node000018" href="$classgWindowMouseEnterEvent.html" title=" " alt="" coords="127,697,322,725"/>
+<area shape="poly" id="edge18_Node000000_Node000018" title=" " alt="" coords="41,478,50,525,62,580,85,635,102,660,121,682,140,696,135,698,118,687,97,664,81,638,57,581,44,526,41,483"/>
+<area shape="rect" id="Node000019" href="$classgWindowMouseExitEvent.html" title=" " alt="" coords="132,749,318,777"/>
+<area shape="poly" id="edge19_Node000000_Node000019" title=" " alt="" coords="39,478,44,535,55,603,65,639,79,674,98,706,121,735,139,748,134,749,118,738,94,709,75,676,60,641,50,605,39,535,39,483"/>
+<area shape="rect" id="Node000020" href="$classgWindowResizeEvent.html" title=" " alt="" coords="144,801,306,829"/>
+<area shape="poly" id="edge20_Node000000_Node000020" title=" " alt="" coords="43,478,55,553,71,645,93,731,107,764,122,787,146,804,141,805,118,790,102,767,88,733,66,646,50,554,43,483"/>
+<area shape="rect" id="Node000021" href="$classgWindowScaleChangedEvent.html" title=" " alt="" coords="120,853,330,881"/>
+<area shape="poly" id="edge21_Node000000_Node000021" title=" " alt="" coords="42,478,52,563,67,671,90,773,105,812,122,839,138,853,133,852,118,842,100,815,85,774,62,672,47,564,42,483"/>
+<area shape="rect" id="Node000008" href="$classgKeyPressedEvent.html" title=" " alt="" coords="414,281,555,309"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="284,333,415,307,411,311,287,337"/>
+<area shape="rect" id="Node000009" href="$classgKeyReleasedEvent.html" title=" " alt="" coords="409,333,559,361"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="284,345,411,346,407,349,286,350"/>
+<area shape="rect" id="Node000011" href="$classgMouseButtonPressedEvent.html" title=" " alt="" coords="382,385,586,413"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="316,397,385,398,380,401,318,402"/>
+<area shape="rect" id="Node000012" href="$classgMouseButtonReleasedEvent.html" title=" " alt="" coords="378,437,590,465"/>
+<area shape="poly" id="edge12_Node000010_Node000012" title=" " alt="" coords="312,414,414,435,409,438,313,419"/>
 </map>

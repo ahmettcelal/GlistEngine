@@ -42,7 +42,7 @@ var NAVTREE =
         [ "Variables", "functions_vars.html", "functions_vars" ],
         [ "Typedefs", "functions_type.html", null ],
         [ "Enumerations", "functions_enum.html", null ],
-        [ "Enumerator", "functions_eval.html", null ],
+        [ "Enumerator", "functions_eval.html", "functions_eval" ],
         [ "Related Symbols", "functions_rela.html", null ]
       ] ]
     ] ],
@@ -64,25 +64,30 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"classgBaseGUIObject.html#ad8a76f59d9975c919cf8d34a2a0eddc6",
-"classgCameraController.html#a579ffe541faeb1f233a96146ed2ffe4d",
-"classgGLFWWindow.html#a45a407047573e2385e5b2f9b89c1c9b6",
-"classgGUICheckbox.html#a883bb353208242baea901a3ec9436740",
-"classgGUIForm.html#aef4f88a9872d7610048804a52ef19299",
-"classgGUIManager.html#a6fb9678be7db5dc07006e24b4b855764",
-"classgGUIResources.html#a126c1fad2129cdd17efece83a39ec4d5",
-"classgGUITimebox.html#ade0bbb82dca8c03f89092f59a72ee01b",
-"classgInversion.html#a6cce2a914986f50da46e7cc456b71755",
-"classgMesh.html#acc096599635c874fc0f48e0b8245bd1b",
-"classgRay.html#a285c31899bd2add727c75e34bad493f0",
-"classgRenderer.html#aa030785a316636046a9563ccb850fffa",
-"classgSkinnedMesh.html#a4b069f43f8b205a56043f915a366d406",
-"classgUUID.html#a558d04655c01413aa035c2098f278a9e",
-"gColor_8h.html#a8cf17d727651616de6f2b79ef32170cd",
-"gKeyCode_8h.html#a28e62d3bdff2a1f2967448dee9022c77",
-"gTiltShift_8h.html",
-"structgRenderer_1_1gSceneLightData.html#a8ce6a13d339bf01998a1ed76e54ce658"
+"classgBaseGUIObject.html#a6f768f37eb2433acaf02c0b2d543205b",
+"classgBoundingBox.html#a0b1fb3ef7b3722bc860368fc3f6ca231",
+"classgFXAA.html#a5af39ce9c1a6019c951898d148760d78",
+"classgGLRenderEngine.html#acfe40a75915903ba17009bae209d5f6d",
+"classgGUIContainer.html#a76f96cad3e43c9d1d8ce9ea9ba451593",
+"classgGUIGraph.html#a5d0d0569a5100a9f07950aafdd1ac9d5",
+"classgGUIManager.html#a7b3c33f069cf019f5805327694751374",
+"classgGUIRadioButton.html#af4482b4a2a9d8af41d39a9bd0c4ba550",
+"classgGUITextbox.html#a1daefb94bc10cf5da30e5e6701cadd23",
+"classgImage.html#a30338f87dc86158460c014bbc2dc3795",
+"classgMaterial.html#a877ba88a0cfb5daae2647dbbc2f627de",
+"classgNode.html#a0d3a820f6eab89ba1533c6085e178681",
+"classgRenderer.html#a1e361a1662d91180059cb497fc1c5609",
+"classgRenderer.html#ac223332acbbe9c2433e750b8ccbbad6b",
+"classgSoftFocus.html#a8eb3f7a706bc499a7991c4c6b08a4bc4",
+"classgTube.html",
+"classgVbo.html#a6443dfa2ab892890d45c4e5bf0aa7f38",
+"gConstants_8h.html#a3db248bf40411e468c1c342303ffc3aa",
+"gKeyCode_8h.html#a34334e551883eff46da45d2cf54819fa",
+"gSpriteAnimator_8h.html",
+"structTouchInput.html#a00f05d6b57702224567352f0b5f540fe",
+"tinyfiledialogs_8c.html#a789b9cfa9fb2cf888db0246f9c2dca9a"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

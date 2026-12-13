@@ -1,5 +1,23 @@
 var searchData=
 [
-  ['greater_0',['GREATER',['../gSpriteAnimation_8h.html#a05ace1778679794e816adbd5d83eb7bca25b5ca2f56d99ba6ffcb5316adac34c1',1,'gSpriteAnimation.h']]],
-  ['greater_5fequal_1',['GREATER_EQUAL',['../gSpriteAnimation_8h.html#a05ace1778679794e816adbd5d83eb7bca4495f63771aa2060042a31363e16d4f9',1,'gSpriteAnimation.h']]]
+  ['false_0',['FALSE',['../gSpriteAnimation_8h.html#a05ace1778679794e816adbd5d83eb7bcaa1e095cc966dbecf6a0d8aad75348d1a',1,'gSpriteAnimation.h']]],
+  ['filemode_5fappend_1',['FILEMODE_APPEND',['../classgFile.html#a3819f303037060ce0d25aa23a135d94fa43b132378680d836921b594b4cd4fa13',1,'gFile']]],
+  ['filemode_5freadonly_2',['FILEMODE_READONLY',['../classgFile.html#a3819f303037060ce0d25aa23a135d94fafa99039afb4a11bef6e5af2d6d913a14',1,'gFile']]],
+  ['filemode_5freadwrite_3',['FILEMODE_READWRITE',['../classgFile.html#a3819f303037060ce0d25aa23a135d94fab29bf2a4b1c04473a795479c7c311a73',1,'gFile']]],
+  ['filemode_5fwriteonly_4',['FILEMODE_WRITEONLY',['../classgFile.html#a3819f303037060ce0d25aa23a135d94face4eb0016b5dc8c5d58cd4ca4199b04e',1,'gFile']]],
+  ['font_5ffreesans_5',['FONT_FREESANS',['../classgGUIManager.html#a9f155884d4f944bafeee79bca0262b5ca15667064df157339d93fe241f2b5440d',1,'gGUIManager']]],
+  ['fonttype_5fbold_6',['FONTTYPE_BOLD',['../classgGUIManager.html#ae4f2a13a0b7a68035644321372ba9d44aa54fe7b039c8e0f842d0c9a8214d5160',1,'gGUIManager']]],
+  ['fonttype_5fbolditalic_7',['FONTTYPE_BOLDITALIC',['../classgGUIManager.html#ae4f2a13a0b7a68035644321372ba9d44a53e082e37d63e3206d4366abeabbdab2',1,'gGUIManager']]],
+  ['fonttype_5fitalic_8',['FONTTYPE_ITALIC',['../classgGUIManager.html#ae4f2a13a0b7a68035644321372ba9d44a39eccf63e01853cbbcb5090d6968a46c',1,'gGUIManager']]],
+  ['fonttype_5fregular_9',['FONTTYPE_REGULAR',['../classgGUIManager.html#ae4f2a13a0b7a68035644321372ba9d44aa863ebb27d38fd40d12efaf7e1a51474',1,'gGUIManager']]],
+  ['function_5ffirstindex_10',['FUNCTION_FIRSTINDEX',['../classgGUIGrid.html#a3c79da474f40ed0f988f1a1cbbd9a24caac9ed0a51fe2734463515961c5d3d0fb',1,'gGUIGrid']]],
+  ['function_5fsender_11',['FUNCTION_SENDER',['../classgGUIGrid.html#a3c79da474f40ed0f988f1a1cbbd9a24caa487669fdbdc4d7be839d4e5844012aa',1,'gGUIGrid']]],
+  ['function_5ftype_12',['FUNCTION_TYPE',['../classgGUIGrid.html#a3c79da474f40ed0f988f1a1cbbd9a24ca65c57a10c910ec811c221f527ed3c65b',1,'gGUIGrid']]],
+  ['functiontype_5fadd_13',['FUNCTIONTYPE_ADD',['../classgGUIGrid.html#acaf00421b3c22c5895ae5ab50d72d42ba8813755a3217065e954f06cfa128dc70',1,'gGUIGrid']]],
+  ['functiontype_5fcopy_14',['FUNCTIONTYPE_COPY',['../classgGUIGrid.html#acaf00421b3c22c5895ae5ab50d72d42baee92484f57f443e8c47860f19f5ddaff',1,'gGUIGrid']]],
+  ['functiontype_5fdivide_15',['FUNCTIONTYPE_DIVIDE',['../classgGUIGrid.html#acaf00421b3c22c5895ae5ab50d72d42baa01521b8ebe6d9fc30682ebebba26a4c',1,'gGUIGrid']]],
+  ['functiontype_5fmultiply_16',['FUNCTIONTYPE_MULTIPLY',['../classgGUIGrid.html#acaf00421b3c22c5895ae5ab50d72d42baec7fd4210bba1b0bfc26242cb39a8729',1,'gGUIGrid']]],
+  ['functiontype_5fnone_17',['FUNCTIONTYPE_NONE',['../classgGUIGrid.html#acaf00421b3c22c5895ae5ab50d72d42ba6951dc6439840d87929e769fadaa0c11',1,'gGUIGrid']]],
+  ['functiontype_5fsub_18',['FUNCTIONTYPE_SUB',['../classgGUIGrid.html#acaf00421b3c22c5895ae5ab50d72d42ba85fa0556d3db897825df9502ae3e3ef1',1,'gGUIGrid']]],
+  ['functiontype_5fsum_19',['FUNCTIONTYPE_SUM',['../classgGUIGrid.html#acaf00421b3c22c5895ae5ab50d72d42baec57857e4944cae10bd9a88f59d5e524',1,'gGUIGrid']]]
 ];

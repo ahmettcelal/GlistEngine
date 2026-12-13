@@ -1,99 +1,99 @@
 <map id="gGUIControl" name="gGUIControl">
-<area shape="rect" id="Node000001" title=" " alt="" coords="468,548,569,573"/>
-<area shape="rect" id="Node000005" href="$classgGUIBitmap.html" title=" " alt="" coords="652,5,753,31"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="519,534,527,427,544,279,556,204,572,136,592,79,615,40,632,28,651,20,653,25,634,32,619,44,597,81,577,137,562,205,549,280,532,427,524,534"/>
-<area shape="rect" id="Node000006" href="$classgGUIBoxPlot.html" title=" " alt="" coords="651,55,755,80"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="519,534,529,436,547,303,560,236,575,175,594,124,615,90,631,78,649,70,651,75,634,82,619,93,598,127,580,176,565,237,552,304,534,437,525,534"/>
-<area shape="rect" id="Node000007" href="$classgGUIButton.html" title=" " alt="" coords="654,104,751,129"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="520,534,531,446,550,328,578,214,595,170,615,139,633,126,653,119,655,124,635,131,619,143,600,172,583,216,555,329,536,446,525,535"/>
-<area shape="rect" id="Node000011" href="$classgGUIColorPicker.html" title=" " alt="" coords="639,153,766,179"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="521,534,533,455,553,352,581,253,597,215,615,188,637,174,640,178,619,192,602,217,586,255,559,353,538,456,526,535"/>
-<area shape="rect" id="Node000012" href="$classgGUIColorbox.html" title=" " alt="" coords="647,203,759,228"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="517,534,521,473,535,394,548,352,565,310,587,272,616,237,630,227,645,220,648,225,632,232,619,241,591,275,570,313,553,353,541,395,527,474,523,534"/>
-<area shape="rect" id="Node000013" href="$classgGUIColumnChart.html" title=" " alt="" coords="633,252,772,277"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="519,534,526,482,542,415,570,347,591,315,616,287,632,275,635,280,619,291,595,318,575,349,547,417,531,483,524,534"/>
-<area shape="rect" id="Node000014" href="$classgGUIContextMenuItem.html" title=" " alt="" coords="617,301,788,327"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="521,534,531,491,549,438,576,383,594,358,616,336,634,324,637,329,619,340,598,361,581,386,554,440,536,493,527,535"/>
-<area shape="rect" id="Node000016" href="$classgGUIDate.html" title=" " alt="" coords="660,351,745,376"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="525,534,537,501,556,460,582,420,616,385,637,373,659,366,661,371,639,378,619,389,586,423,561,463,542,503,530,536"/>
-<area shape="rect" id="Node000017" href="$classgGUIDivider.html" title=" " alt="" coords="652,400,753,425"/>
-<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="531,535,565,484,588,457,616,434,651,419,653,424,619,439,592,461,569,487,535,538"/>
-<area shape="rect" id="Node000018" href="$classgGUIGraph.html" title=" " alt="" coords="656,449,749,475"/>
-<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="542,537,575,509,616,484,655,469,657,474,619,488,579,514,545,541"/>
-<area shape="rect" id="Node000021" href="$classgGUIMenuItem.html" title=" " alt="" coords="643,499,763,524"/>
-<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="579,542,653,522,655,527,580,547"/>
-<area shape="rect" id="Node000023" href="$classgGUIPieGraph.html" title=" " alt="" coords="646,548,759,573"/>
-<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="583,558,645,558,645,563,583,563"/>
-<area shape="rect" id="Node000024" href="$classgGUIProgressBar.html" title=" " alt="" coords="637,597,769,623"/>
-<area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="580,574,655,595,653,600,579,579"/>
-<area shape="rect" id="Node000025" href="$classgGUIRadarChart.html" title=" " alt="" coords="639,647,766,672"/>
-<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="545,581,579,608,619,633,647,644,645,649,616,638,575,612,542,585"/>
-<area shape="rect" id="Node000026" href="$classgGUIRadioButton.html" title=" " alt="" coords="635,696,770,721"/>
-<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="535,584,569,634,592,660,619,682,641,694,638,698,616,687,588,664,565,638,531,587"/>
-<area shape="rect" id="Node000027" href="$classgGUIScrollable.html" title=" " alt="" coords="643,745,762,771"/>
-<area shape="poly" id="edge26_Node000001_Node000027" title=" " alt="" coords="530,585,542,619,561,658,586,698,619,732,645,746,642,750,616,736,582,701,556,661,537,621,525,587"/>
-<area shape="rect" id="Node000043" href="$classgGUISizer.html" title=" " alt="" coords="659,795,746,820"/>
-<area shape="poly" id="edge42_Node000001_Node000043" title=" " alt="" coords="527,586,536,629,554,682,581,735,598,760,619,781,638,793,660,800,658,805,636,798,616,785,594,763,576,738,549,684,531,630,521,587"/>
-<area shape="rect" id="Node000044" href="$classgGUISizerSpace.html" title=" " alt="" coords="640,844,765,869"/>
-<area shape="poly" id="edge43_Node000001_Node000044" title=" " alt="" coords="524,587,531,639,547,704,575,772,595,803,619,831,641,844,638,849,616,835,591,807,570,775,542,706,526,640,519,588"/>
-<area shape="rect" id="Node000045" href="$classgGUISlider.html" title=" " alt="" coords="657,893,748,919"/>
-<area shape="poly" id="edge44_Node000001_Node000045" title=" " alt="" coords="523,587,527,647,541,726,553,768,570,809,591,847,619,880,637,892,658,899,656,904,635,897,616,884,587,850,565,811,548,770,535,727,521,648,517,588"/>
-<area shape="rect" id="Node000046" href="$classgGUISwitchButton.html" title=" " alt="" coords="633,943,773,968"/>
-<area shape="poly" id="edge45_Node000001_Node000046" title=" " alt="" coords="526,587,538,665,559,768,586,866,602,904,619,929,634,940,631,945,615,933,597,907,581,868,553,770,533,666,521,587"/>
-<area shape="rect" id="Node000047" href="$classgGUIText.html" title=" " alt="" coords="662,992,743,1017"/>
-<area shape="poly" id="edge46_Node000001_Node000047" title=" " alt="" coords="525,587,536,675,555,793,583,906,600,949,619,979,639,992,663,999,661,1005,637,997,615,983,595,952,578,907,550,794,531,676,520,587"/>
-<area shape="rect" id="Node000048" href="$classgGUITextbox.html" title=" " alt="" coords="650,1041,755,1067"/>
-<area shape="poly" id="edge47_Node000001_Node000048" title=" " alt="" coords="525,587,534,684,552,817,565,884,580,945,598,995,619,1028,634,1039,651,1046,649,1051,631,1044,615,1032,594,997,575,946,560,885,547,818,529,685,519,587"/>
-<area shape="rect" id="Node000049" href="$classgGUITooltipText.html" title=" " alt="" coords="641,1091,765,1116"/>
-<area shape="poly" id="edge48_Node000001_Node000049" title=" " alt="" coords="524,587,532,694,549,841,562,916,577,984,597,1040,619,1077,642,1093,639,1097,615,1081,592,1042,572,986,556,917,544,842,527,695,519,588"/>
-<area shape="rect" id="Node000002" href="$classgBaseGUIObject.html" title=" " alt="" coords="292,548,420,573"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="434,558,468,558,468,563,434,563"/>
-<area shape="rect" id="Node000003" href="$classgRenderObject.html" title=" " alt="" coords="125,548,244,573"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="258,558,292,558,292,563,258,563"/>
-<area shape="rect" id="Node000004" href="$classgObject.html" title=" " alt="" coords="5,548,77,573"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="91,558,125,558,125,563,91,563"/>
-<area shape="rect" id="Node000008" href="$classgGUICheckbox.html" title=" " alt="" coords="860,55,979,80"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="764,100,862,77,863,83,765,105"/>
-<area shape="rect" id="Node000009" href="$classgGUIImageButton.html" title=" " alt="" coords="850,104,989,129"/>
-<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="765,114,850,114,850,119,765,119"/>
-<area shape="rect" id="Node000010" href="$classgGUIToolbarButton.html" title=" " alt="" coords="847,153,991,179"/>
-<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="765,128,863,151,862,156,764,133"/>
-<area shape="rect" id="Node000015" href="$classgGUIContextMenu.html" title=" " alt="" coords="849,301,990,327"/>
-<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="802,311,848,311,848,317,802,317"/>
-<area shape="rect" id="Node000019" href="$classgGUICandleStickChart.html" title=" " alt="" coords="836,400,1003,425"/>
-<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="762,446,862,423,863,428,763,451"/>
-<area shape="rect" id="Node000020" href="$classgGUILineGraph.html" title=" " alt="" coords="859,449,979,475"/>
-<area shape="poly" id="edge19_Node000018_Node000020" title=" " alt="" coords="763,459,859,459,859,465,763,465"/>
-<area shape="rect" id="Node000022" href="$classgGUIMenubar.html" title=" " alt="" coords="864,499,975,524"/>
-<area shape="poly" id="edge21_Node000021_Node000022" title=" " alt="" coords="777,509,864,509,864,514,777,514"/>
-<area shape="rect" id="Node000028" href="$classgGUIContainer.html" title=" " alt="" coords="861,597,978,623"/>
-<area shape="poly" id="edge27_Node000027_Node000028" title=" " alt="" coords="773,741,786,732,797,720,804,709,810,684,816,659,823,646,834,633,859,619,862,623,838,637,827,649,821,661,815,685,809,711,801,724,790,736,776,745"/>
-<area shape="rect" id="Node000037" href="$classgGUIGrid.html" title=" " alt="" coords="879,647,960,672"/>
-<area shape="poly" id="edge36_Node000027_Node000037" title=" " alt="" coords="773,738,787,732,801,720,810,708,819,695,835,682,877,665,879,670,837,687,823,699,814,711,805,724,789,736,776,743"/>
-<area shape="rect" id="Node000038" href="$classgGUIListbox.html" title=" " alt="" coords="869,696,970,721"/>
-<area shape="poly" id="edge37_Node000027_Node000038" title=" " alt="" coords="772,740,868,717,869,723,773,745"/>
-<area shape="rect" id="Node000039" href="$classgGUINavigation.html" title=" " alt="" coords="857,745,982,771"/>
-<area shape="poly" id="edge38_Node000027_Node000039" title=" " alt="" coords="776,755,857,755,857,761,776,761"/>
-<area shape="rect" id="Node000040" href="$classgGUISurface.html" title=" " alt="" coords="868,795,971,820"/>
-<area shape="poly" id="edge39_Node000027_Node000040" title=" " alt="" coords="773,771,868,793,867,798,772,776"/>
-<area shape="rect" id="Node000041" href="$classgGUITable.html" title=" " alt="" coords="875,844,963,869"/>
-<area shape="poly" id="edge40_Node000027_Node000041" title=" " alt="" coords="774,773,789,781,805,794,814,806,823,819,837,830,876,846,874,851,835,835,819,822,810,810,801,797,787,786,772,778"/>
-<area shape="rect" id="Node000042" href="$classgGUITreelist.html" title=" " alt="" coords="869,893,970,919"/>
-<area shape="poly" id="edge41_Node000027_Node000042" title=" " alt="" coords="776,772,790,781,801,794,808,807,815,832,820,857,827,868,838,880,852,889,869,896,867,901,850,894,834,884,823,872,816,859,809,833,803,809,797,797,786,785,773,777"/>
-<area shape="rect" id="Node000029" href="$classgGUIDropdownList.html" title=" " alt="" coords="1051,425,1193,451"/>
-<area shape="poly" id="edge28_Node000028_Node000029" title=" " alt="" coords="947,587,1001,535,1014,514,1022,496,1032,478,1049,460,1069,448,1071,453,1052,464,1036,481,1027,498,1019,517,1005,538,950,590"/>
-<area shape="rect" id="Node000030" href="$classgGUINotebook.html" title=" " alt="" coords="1063,475,1181,500"/>
-<area shape="poly" id="edge29_Node000028_Node000030" title=" " alt="" coords="944,586,991,548,1049,510,1078,498,1080,503,1052,515,994,552,947,590"/>
-<area shape="rect" id="Node000031" href="$classgGUINumberBox.html" title=" " alt="" coords="1057,524,1187,549"/>
-<area shape="poly" id="edge30_Node000028_Node000031" title=" " alt="" coords="967,590,1050,559,1084,547,1086,552,1052,565,968,595"/>
-<area shape="rect" id="Node000032" href="$classgGUIPane.html" title=" " alt="" coords="1079,573,1165,599"/>
-<area shape="poly" id="edge31_Node000028_Node000032" title=" " alt="" coords="992,599,1079,588,1079,594,992,604"/>
-<area shape="rect" id="Node000033" href="$classgGUIPanel.html" title=" " alt="" coords="1077,623,1167,648"/>
-<area shape="poly" id="edge32_Node000028_Node000033" title=" " alt="" coords="992,616,1077,627,1077,632,992,622"/>
-<area shape="rect" id="Node000034" href="$classgGUIStatusBar.html" title=" " alt="" coords="1063,672,1181,697"/>
-<area shape="poly" id="edge33_Node000028_Node000034" title=" " alt="" coords="981,624,1004,633,1052,658,1081,669,1079,674,1050,663,1002,638,979,629"/>
-<area shape="rect" id="Node000035" href="$classgGUITimebox.html" title=" " alt="" coords="1067,721,1177,747"/>
-<area shape="poly" id="edge34_Node000028_Node000035" title=" " alt="" coords="992,625,1004,633,1021,652,1029,671,1037,690,1052,708,1071,719,1069,724,1049,712,1032,693,1024,673,1017,655,1001,637,989,630"/>
-<area shape="rect" id="Node000036" href="$classgGUIToolbar.html" title=" " alt="" coords="1071,771,1173,796"/>
-<area shape="poly" id="edge35_Node000028_Node000036" title=" " alt="" coords="992,624,1004,633,1018,649,1025,665,1030,697,1034,728,1040,743,1052,757,1073,770,1070,775,1049,761,1036,745,1029,729,1024,697,1020,667,1013,652,1001,637,989,628"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="465,604,566,632"/>
+<area shape="rect" id="Node000005" href="$classgGUIBitmap.html" title=" " alt="" coords="649,5,749,33"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="515,588,522,471,538,308,550,226,566,150,587,87,612,44,628,31,650,23,646,27,631,35,616,48,592,90,572,151,556,227,543,309,527,471,520,589"/>
+<area shape="rect" id="Node000006" href="$classgGUIBoxPlot.html" title=" " alt="" coords="647,57,750,85"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="516,588,524,480,541,334,554,259,569,191,589,135,612,96,627,83,649,76,645,80,630,88,616,100,593,137,575,193,559,260,546,334,529,481,521,589"/>
+<area shape="rect" id="Node000007" href="$classgGUIButton.html" title=" " alt="" coords="651,109,747,137"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="517,588,526,490,544,359,557,293,572,232,591,183,612,148,629,135,652,127,648,131,632,139,616,152,595,185,578,234,562,294,550,360,531,491,522,589"/>
+<area shape="rect" id="Node000011" href="$classgGUIColorPicker.html" title=" " alt="" coords="636,161,762,189"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="517,588,528,500,548,384,575,274,592,230,612,200,637,185,634,189,616,204,597,233,581,275,553,385,534,501,522,589"/>
+<area shape="rect" id="Node000012" href="$classgGUIColorbox.html" title=" " alt="" coords="643,213,754,241"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="513,587,515,520,528,431,540,383,557,336,581,291,612,252,626,241,645,234,641,238,629,245,616,256,586,294,562,338,545,384,533,432,521,521,518,589"/>
+<area shape="rect" id="Node000013" href="$classgGUIColumnChart.html" title=" " alt="" coords="630,265,768,293"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="515,587,520,529,534,453,547,413,563,374,585,337,612,304,633,292,629,295,615,308,589,340,568,376,552,415,540,455,525,530,520,589"/>
+<area shape="rect" id="Node000014" href="$classgGUIContextMenuItem.html" title=" " alt="" coords="614,317,784,345"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="517,588,525,538,541,476,569,412,589,382,612,356,633,344,630,347,615,360,593,385,574,414,546,478,530,539,522,590"/>
+<area shape="rect" id="Node000016" href="$classgGUIDate.html" title=" " alt="" coords="657,369,741,397"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="520,588,531,548,549,500,576,450,612,408,633,395,658,388,654,391,635,399,615,412,580,453,554,502,536,550,525,590"/>
+<area shape="rect" id="Node000017" href="$classgGUIDivider.html" title=" " alt="" coords="649,421,749,449"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="525,588,557,524,582,489,612,460,650,443,646,446,615,464,586,493,562,526,530,591"/>
+<area shape="rect" id="Node000018" href="$classgGUIGraph.html" title=" " alt="" coords="653,473,745,501"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="533,590,567,550,612,512,654,495,650,499,615,516,571,554,537,593"/>
+<area shape="rect" id="Node000021" href="$classgGUILine.html" title=" " alt="" coords="659,525,739,553"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="552,594,613,563,660,549,656,552,615,568,555,598"/>
+<area shape="rect" id="Node000022" href="$classgGUIMenuItem.html" title=" " alt="" coords="639,577,758,605"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="580,606,641,599,636,601,582,611"/>
+<area shape="rect" id="Node000024" href="$classgGUIPieGraph.html" title=" " alt="" coords="643,629,755,657"/>
+<area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="580,624,645,634,640,636,582,629"/>
+<area shape="rect" id="Node000025" href="$classgGUIProgressBar.html" title=" " alt="" coords="633,681,764,709"/>
+<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="554,637,615,666,650,680,645,681,613,671,555,642"/>
+<area shape="rect" id="Node000026" href="$classgGUIRadarChart.html" title=" " alt="" coords="636,733,762,761"/>
+<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="536,641,571,681,615,718,642,732,636,733,612,723,567,685,535,647"/>
+<area shape="rect" id="Node000027" href="$classgGUIRadioButton.html" title=" " alt="" coords="632,785,766,813"/>
+<area shape="poly" id="edge26_Node000001_Node000027" title=" " alt="" coords="528,644,562,709,586,742,615,770,638,785,632,785,612,775,582,745,558,711,527,649"/>
+<area shape="rect" id="Node000028" href="$classgGUIScrollable.html" title=" " alt="" coords="640,837,758,865"/>
+<area shape="poly" id="edge27_Node000001_Node000028" title=" " alt="" coords="523,644,536,686,554,733,580,781,615,822,642,840,637,840,612,827,576,784,549,735,531,687,522,649"/>
+<area shape="rect" id="Node000044" href="$classgGUISizer.html" title=" " alt="" coords="656,889,742,917"/>
+<area shape="poly" id="edge42_Node000001_Node000044" title=" " alt="" coords="520,644,530,696,547,757,574,820,593,849,615,874,635,887,658,897,653,898,632,892,612,879,589,852,569,823,542,759,525,697,519,649"/>
+<area shape="rect" id="Node000045" href="$classgGUISizerSpace.html" title=" " alt="" coords="637,941,761,969"/>
+<area shape="poly" id="edge43_Node000001_Node000045" title=" " alt="" coords="518,645,525,705,540,780,552,820,568,859,589,895,615,927,639,944,634,943,612,930,585,898,564,861,547,822,535,782,520,706,516,650"/>
+<area shape="rect" id="Node000046" href="$classgGUISlider.html" title=" " alt="" coords="654,993,744,1021"/>
+<area shape="poly" id="edge44_Node000001_Node000046" title=" " alt="" coords="517,645,521,715,533,803,545,851,562,897,586,940,616,979,633,991,656,1002,651,1002,631,996,612,982,581,943,558,899,540,852,528,804,515,715,515,650"/>
+<area shape="rect" id="Node000047" href="$classgGUISwitchButton.html" title=" " alt="" coords="629,1045,768,1073"/>
+<area shape="poly" id="edge45_Node000001_Node000047" title=" " alt="" coords="521,645,534,735,553,850,581,959,597,1002,616,1031,632,1045,627,1044,612,1034,592,1004,576,961,548,851,529,735,519,650"/>
+<area shape="rect" id="Node000048" href="$classgGUIText.html" title=" " alt="" coords="659,1097,739,1125"/>
+<area shape="poly" id="edge46_Node000001_Node000048" title=" " alt="" coords="520,645,531,745,550,875,562,941,578,1001,595,1050,616,1083,635,1097,661,1107,656,1107,633,1102,612,1086,591,1052,572,1002,557,942,544,876,526,745,518,650"/>
+<area shape="rect" id="Node000049" href="$classgGUITextbox.html" title=" " alt="" coords="647,1149,751,1177"/>
+<area shape="poly" id="edge47_Node000001_Node000049" title=" " alt="" coords="520,645,529,754,546,901,559,975,575,1042,593,1097,616,1135,630,1146,649,1157,644,1156,627,1151,612,1138,589,1099,569,1043,554,976,541,901,524,755,517,649"/>
+<area shape="rect" id="Node000050" href="$classgGUITooltipText.html" title=" " alt="" coords="637,1201,760,1229"/>
+<area shape="poly" id="edge48_Node000001_Node000050" title=" " alt="" coords="519,645,527,764,543,926,556,1008,572,1083,592,1145,616,1187,639,1205,634,1204,612,1190,587,1147,567,1085,550,1009,538,927,522,765,517,650"/>
+<area shape="rect" id="Node000002" href="$classgBaseGUIObject.html" title=" " alt="" coords="290,604,417,632"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="432,615,467,617,463,619,434,620"/>
+<area shape="rect" id="Node000003" href="$classgRenderObject.html" title=" " alt="" coords="125,604,242,632"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="256,616,292,616,287,619,259,620"/>
+<area shape="rect" id="Node000004" href="$classgObject.html" title=" " alt="" coords="5,604,77,632"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="91,616,126,616,122,620,94,620"/>
+<area shape="rect" id="Node000008" href="$classgGUICheckbox.html" title=" " alt="" coords="856,57,973,85"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="761,106,858,84,853,87,764,110"/>
+<area shape="rect" id="Node000009" href="$classgGUIImageButton.html" title=" " alt="" coords="846,109,983,137"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="762,121,848,122,843,124,764,126"/>
+<area shape="rect" id="Node000010" href="$classgGUIToolbarButton.html" title=" " alt="" coords="843,161,986,189"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="761,136,856,160,851,162,763,141"/>
+<area shape="rect" id="Node000015" href="$classgGUIContextMenu.html" title=" " alt="" coords="844,317,985,345"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="798,329,847,330,842,332,800,334"/>
+<area shape="rect" id="Node000019" href="$classgGUICandleStickChart.html" title=" " alt="" coords="832,448,997,476"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="759,478,834,470,829,473,761,482"/>
+<area shape="rect" id="Node000020" href="$classgGUILineGraph.html" title=" " alt="" coords="855,500,974,528"/>
+<area shape="poly" id="edge19_Node000018_Node000020" title=" " alt="" coords="760,492,857,506,852,507,761,497"/>
+<area shape="rect" id="Node000023" href="$classgGUIMenubar.html" title=" " alt="" coords="860,577,970,605"/>
+<area shape="poly" id="edge22_Node000022_Node000023" title=" " alt="" coords="773,589,862,590,857,592,775,594"/>
+<area shape="rect" id="Node000029" href="$classgGUIContainer.html" title=" " alt="" coords="856,681,973,709"/>
+<area shape="poly" id="edge28_Node000028_Node000029" title=" " alt="" coords="770,831,782,823,793,810,800,798,805,773,811,746,818,733,830,720,858,706,854,709,834,724,823,736,816,748,811,774,805,800,798,813,786,826,773,835"/>
+<area shape="rect" id="Node000038" href="$classgGUIGrid.html" title=" " alt="" coords="874,733,955,761"/>
+<area shape="poly" id="edge36_Node000028_Node000038" title=" " alt="" coords="770,829,782,822,797,810,806,798,815,785,831,772,876,755,872,757,833,776,819,788,810,801,801,814,786,827,773,834"/>
+<area shape="rect" id="Node000039" href="$classgGUIListbox.html" title=" " alt="" coords="864,785,965,813"/>
+<area shape="poly" id="edge37_Node000028_Node000039" title=" " alt="" coords="772,831,866,810,861,812,774,836"/>
+<area shape="rect" id="Node000040" href="$classgGUINavigation.html" title=" " alt="" coords="852,837,977,865"/>
+<area shape="poly" id="edge38_Node000028_Node000040" title=" " alt="" coords="772,849,854,851,849,852,773,854"/>
+<area shape="rect" id="Node000041" href="$classgGUISurface.html" title=" " alt="" coords="864,889,966,917"/>
+<area shape="poly" id="edge39_Node000028_Node000041" title=" " alt="" coords="772,866,866,890,860,891,773,871"/>
+<area shape="rect" id="Node000042" href="$classgGUITable.html" title=" " alt="" coords="871,941,958,969"/>
+<area shape="poly" id="edge40_Node000028_Node000042" title=" " alt="" coords="772,868,786,876,801,889,810,902,819,914,833,926,873,946,868,945,831,931,815,918,806,905,797,892,782,880,772,874"/>
+<area shape="rect" id="Node000043" href="$classgGUITreelist.html" title=" " alt="" coords="864,993,965,1021"/>
+<area shape="poly" id="edge41_Node000028_Node000043" title=" " alt="" coords="772,867,786,876,798,889,805,902,811,929,816,954,823,966,834,978,867,998,861,998,830,983,818,969,811,956,805,930,800,904,793,892,782,880,771,872"/>
+<area shape="rect" id="Node000030" href="$classgGUIDropdownList.html" title=" " alt="" coords="1045,525,1188,553"/>
+<area shape="poly" id="edge29_Node000029_Node000030" title=" " alt="" coords="940,669,995,615,1018,588,1044,564,1071,552,1066,555,1047,568,1022,591,999,618,944,673"/>
+<area shape="rect" id="Node000031" href="$classgGUINotebook.html" title=" " alt="" coords="1058,577,1175,605"/>
+<area shape="poly" id="edge30_Node000029_Node000031" title=" " alt="" coords="949,670,1044,615,1076,604,1071,607,1047,620,951,675"/>
+<area shape="rect" id="Node000032" href="$classgGUINumberBox.html" title=" " alt="" coords="1051,629,1182,657"/>
+<area shape="poly" id="edge31_Node000029_Node000032" title=" " alt="" coords="985,674,1062,657,1057,659,987,679"/>
+<area shape="rect" id="Node000033" href="$classgGUIPane.html" title=" " alt="" coords="1074,681,1159,709"/>
+<area shape="poly" id="edge32_Node000029_Node000033" title=" " alt="" coords="988,693,1076,694,1071,696,989,698"/>
+<area shape="rect" id="Node000034" href="$classgGUIPanel.html" title=" " alt="" coords="1072,733,1161,761"/>
+<area shape="poly" id="edge33_Node000029_Node000034" title=" " alt="" coords="986,711,1075,736,1069,736,986,716"/>
+<area shape="rect" id="Node000035" href="$classgGUIStatusBar.html" title=" " alt="" coords="1058,785,1175,813"/>
+<area shape="poly" id="edge34_Node000029_Node000035" title=" " alt="" coords="986,713,999,720,1014,733,1024,745,1033,758,1047,770,1071,785,1066,785,1044,775,1029,761,1019,748,1010,736,996,724,986,718"/>
+<area shape="rect" id="Node000036" href="$classgGUITimebox.html" title=" " alt="" coords="1061,837,1172,865"/>
+<area shape="poly" id="edge35_Node000029_Node000036" title=" " alt="" coords="987,711,999,720,1011,733,1018,746,1024,772,1030,798,1036,810,1047,823,1066,837,1061,837,1044,826,1032,813,1025,800,1019,773,1013,748,1007,736,996,724,987,717"/>
 </map>

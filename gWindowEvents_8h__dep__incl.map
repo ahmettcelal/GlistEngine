@@ -1,33 +1,34 @@
 <map id="gWindowEvents.h" name="gWindowEvents.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="551,5,689,31"/>
-<area shape="rect" id="Node000002" href="$gBaseWindow_8h.html" title=" " alt="" coords="392,79,517,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="582,38,483,81,481,76,580,34"/>
-<area shape="rect" id="Node000014" href="$gCameraController_8h.html" title=" " alt="" coords="542,79,698,104"/>
-<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="623,44,623,79,617,79,617,44"/>
-<area shape="rect" id="Node000015" href="$gInputManager_8h.html" title=" " alt="" coords="723,79,853,104"/>
-<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="661,34,762,76,759,81,658,38"/>
-<area shape="rect" id="Node000003" href="$gAppManager_8h.html" title=" " alt="" coords="319,152,441,177"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="435,115,394,154,390,150,431,111"/>
-<area shape="rect" id="Node000013" href="$gGLFWWindow_8h.html" title=" " alt="" coords="465,152,596,177"/>
-<area shape="poly" id="edge14_Node000002_Node000013" title=" " alt="" coords="479,111,520,150,516,154,475,115"/>
-<area shape="rect" id="Node000004" href="$gBaseApp_8h.html" title=" " alt="" coords="331,225,429,251"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="383,191,383,225,377,225,377,191"/>
-<area shape="rect" id="Node000005" href="$gBaseCanvas_8h.html" title=" " alt="" coords="220,299,343,324"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="347,260,292,301,289,296,344,256"/>
-<area shape="rect" id="Node000008" href="$gGUIDropdownList_8h.html" title=" " alt="" coords="339,372,493,397"/>
-<area shape="poly" id="edge13_Node000004_Node000008" title=" " alt="" coords="389,264,416,371,411,372,384,265"/>
-<area shape="rect" id="Node000011" href="$gBasePlugin_8h.html" title=" " alt="" coords="417,299,532,324"/>
-<area shape="poly" id="edge11_Node000004_Node000011" title=" " alt="" coords="408,257,461,296,458,301,405,261"/>
-<area shape="rect" id="Node000012" href="$gGUIAppThread_8h.html" title=" " alt="" coords="556,299,692,324"/>
-<area shape="poly" id="edge12_Node000004_Node000012" title=" " alt="" coords="433,252,585,296,584,301,431,257"/>
-<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="314,289,369,249,373,253,318,293"/>
-<area shape="rect" id="Node000006" href="$gCanvasManager_8h.html" title=" " alt="" coords="5,372,152,397"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="237,331,112,374,111,369,235,326"/>
-<area shape="rect" id="Node000007" href="$gGUIColorPicker_8h.html" title=" " alt="" coords="176,372,315,397"/>
-<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="272,337,254,373,249,371,267,335"/>
-<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="316,328,395,369,393,374,314,333"/>
-<area shape="rect" id="Node000009" href="$gGUIToolbar_8h.html" title=" " alt="" coords="360,445,472,471"/>
-<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="419,411,419,445,413,445,413,411"/>
-<area shape="rect" id="Node000010" href="$gGUINavigation_8h.html" title=" " alt="" coords="347,519,485,544"/>
-<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="419,484,419,519,413,519,413,484"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="384,5,521,33"/>
+<area shape="rect" id="Node000002" href="$gAppManager_8h.html" title=" " alt="" coords="316,157,438,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="412,44,396,61,380,82,374,101,373,121,376,157,371,156,367,121,369,100,376,80,392,57,416,40"/>
+<area shape="rect" id="Node000004" href="$gBaseCanvas_8h.html" title=" " alt="" coords="217,308,339,336"/>
+<area shape="poly" id="edge12_Node000001_Node000004" title=" " alt="" coords="414,43,388,64,357,90,328,122,306,158,292,199,284,241,280,308,275,307,279,241,287,198,301,156,324,118,353,86,385,60,418,40"/>
+<area shape="rect" id="Node000012" href="$gBaseWindow_8h.html" title=" " alt="" coords="390,81,515,109"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="454,46,455,81,450,80,452,51"/>
+<area shape="rect" id="Node000014" href="$gCameraController_8h.html" title=" " alt="" coords="539,81,694,109"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="496,37,590,80,585,81,496,42"/>
+<area shape="rect" id="Node000015" href="$gInputManager_8h.html" title=" " alt="" coords="718,81,848,109"/>
+<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="527,34,726,79,721,81,527,40"/>
+<area shape="rect" id="Node000003" href="$gBaseApp_8h.html" title=" " alt="" coords="328,232,426,260"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="378,198,379,233,374,231,376,203"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="345,271,297,310,294,305,349,268"/>
+<area shape="rect" id="Node000007" href="$gGUIDropdownList_8h.html" title=" " alt="" coords="336,384,490,411"/>
+<area shape="poly" id="edge11_Node000003_Node000007" title=" " alt="" coords="385,273,412,384,407,382,382,277"/>
+<area shape="rect" id="Node000010" href="$gBasePlugin_8h.html" title=" " alt="" coords="415,308,528,336"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="406,267,457,307,452,308,405,272"/>
+<area shape="rect" id="Node000011" href="$gGUIAppThread_8h.html" title=" " alt="" coords="552,308,687,336"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="435,262,578,307,573,308,435,268"/>
+<area shape="rect" id="Node000005" href="$gCanvasManager_8h.html" title=" " alt="" coords="5,384,151,411"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="227,344,115,385,112,381,230,339"/>
+<area shape="rect" id="Node000006" href="$gGUIColorPicker_8h.html" title=" " alt="" coords="175,384,312,411"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="267,348,252,385,247,382,264,352"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="315,341,391,383,386,384,315,346"/>
+<area shape="rect" id="Node000008" href="$gGUIToolbar_8h.html" title=" " alt="" coords="357,459,468,487"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="414,425,415,460,410,457,411,429"/>
+<area shape="rect" id="Node000009" href="$gGUINavigation_8h.html" title=" " alt="" coords="344,535,481,563"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="415,501,415,536,411,533,411,505"/>
+<area shape="poly" id="edge14_Node000012_Node000002" title=" " alt="" coords="426,121,392,158,388,154,430,118"/>
+<area shape="rect" id="Node000013" href="$gGLFWWindow_8h.html" title=" " alt="" coords="462,157,592,184"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="477,117,517,156,511,156,477,123"/>
 </map>
